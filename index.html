@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo API Tester Lite v1000.0</title><link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<meta name="description" content="Build API requests and generate curl, fetch and Python requests code locally. Generates code only — it does not call APIs.">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#070b10;--panel:#0d141d;--panel2:#111c28;--line:#223447;--text:#e8f2f8;--muted:#93a9ba;--accent:#35d0a5;--accent2:#ffb454;--danger:#ff7a7a;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{min-height:100vh}
+.app{display:flex;min-height:100vh;max-width:1100px;margin:0 auto}
+/* Left scrolling icon rail */
+.rail{width:68px;flex:0 0 68px;background:#0a1018;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:stretch;overflow-y:auto;overflow-x:hidden;max-height:100vh;position:sticky;top:0;scrollbar-width:thin}
+.rail .logo{font-family:var(--mono);font-weight:800;color:var(--accent);text-align:center;padding:14px 2px 10px;font-size:15px;line-height:1.15;border-bottom:1px solid var(--line)}
+.rail .logo small{display:block;color:var(--muted);font-weight:400;font-size:9px;margin-top:3px}
+.rail button{background:none;border:0;border-left:3px solid transparent;color:var(--muted);padding:11px 2px 9px;cursor:pointer;font-size:10px;line-height:1.25;text-align:center;width:100%}
+.rail button .ic{display:block;font-size:19px;line-height:1.2;font-family:var(--mono)}
+.rail button.active{color:var(--accent);border-left-color:var(--accent);background:var(--panel2)}
+.rail button:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+main{flex:1;min-width:0;padding:16px 14px 40px}
+header.top{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px}
+h1{font-size:22px;margin:0;line-height:1.2}
+h1 .ver{color:var(--accent);font-family:var(--mono);font-size:14px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px;line-height:1.45}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:var(--muted);background:var(--panel)}
+.badge.hot{color:#06251c;background:var(--accent);border-color:var(--accent);font-weight:700}
+.warn{border:1px solid var(--accent2);background:#241a08;color:#ffd9a0;border-radius:10px;padding:11px 12px;font-size:13px;line-height:1.5;margin:0 0 14px}
+.warn strong{color:var(--accent2)}
+.panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.panel.active{display:block}
+.panel h2{font-size:17px;margin:0 0 4px}
+.panel .hint{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 12px}
+label{display:block;font-size:12px;color:var(--muted);margin:12px 0 5px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{width:100%;min-width:0;background:#060a0f;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font-size:15px;font-family:var(--mono)}
+textarea{min-height:150px;resize:vertical;line-height:1.5}
+.row{display:flex;gap:8px;align-items:stretch}
+.row>*{min-width:0}
+.row .grow{flex:1}
+select.method{flex:0 0 118px;font-weight:700;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 11px;font-family:var(--mono);font-size:12px;cursor:pointer}
+.chip.active{color:#06251c;background:var(--accent);border-color:var(--accent);font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+button.btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+button.btn.primary{background:var(--accent);color:#06251c;border-color:var(--accent);font-weight:800}
+button.btn.danger{color:var(--danger)}
+button.btn:active{transform:translateY(1px)}
+.hrow{display:flex;gap:7px;margin-bottom:8px;align-items:stretch}
+.hrow .h-key{flex:1}.hrow .h-val{flex:1.4}
+.hrow .rm{flex:0 0 42px;background:var(--panel2);color:var(--danger);border:1px solid var(--line);border-radius:9px;cursor:pointer;font-size:16px}
+pre.code{background:#04070a;border:1px solid var(--line);border-radius:11px;padding:13px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.55;white-space:pre;margin:12px 0 0;color:#c9f5e6;min-height:180px}
+.status{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6;word-break:break-word}
+.status .ok{color:var(--accent)}.status .bad{color:var(--danger)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}
+.stat b{display:block;font-family:var(--mono);font-size:17px;color:var(--accent)}
+.stat span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:12px;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:15px;font-family:var(--mono)}
+.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.card .btns{margin-top:10px}
+ul.tight{margin:8px 0;padding-left:19px;color:var(--muted);font-size:14px;line-height:1.65}
+ul.tight strong{color:var(--text)}
+.price{font-family:var(--mono);font-size:26px;color:var(--accent);font-weight:800}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:var(--accent);color:#06251c;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14px;display:none;z-index:20;max-width:92vw;text-align:center}
+footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px;text-align:center}
+@media(max-width:430px){.rail{width:60px;flex-basis:60px}main{padding:13px 10px 36px}h1{font-size:19px}select.method{flex-basis:104px}.stats{grid-template-columns:repeat(2,1fr)}.hrow{flex-wrap:wrap}.hrow .h-key,.hrow .h-val{flex:1 1 40%}}
+/* Xgo SpaceX-Watch style pass: 3D watermark + spacey buttons + smaller clearer font */
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif!important;font-size:15.5px!important;font-weight:500;line-height:1.55!important;letter-spacing:.015em;color:#f8fbff}
+@media(max-width:640px){body{font-size:15px!important}}
+header,header.top,.hero{position:relative;overflow:hidden;isolation:isolate}
+.xgo-watermark{position:absolute;left:50%;top:50%;width:clamp(250px,68vw,390px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;opacity:.30;transform:translate(-50%,-50%) perspective(700px) rotateX(12deg) rotateY(-14deg);filter:drop-shadow(0 24px 34px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(34,211,238,.55));-webkit-mask-image:radial-gradient(circle,#000 55%,transparent 72%);mask-image:radial-gradient(circle,#000 55%,transparent 72%);pointer-events:none;z-index:0;animation:xgoFloat 8s ease-in-out infinite}
+@media(max-width:640px){.xgo-watermark{width:min(330px,86vw);opacity:.27}}
+@keyframes xgoFloat{0%,100%{transform:translate(-50%,-52%) perspective(700px) rotateX(12deg) rotateY(-14deg)}50%{transform:translate(-50%,-47%) perspective(700px) rotateX(8deg) rotateY(-6deg) scale(1.03)}}
+header>*{position:relative;z-index:2}
+h1{text-shadow:0 3px 14px rgba(0,0,0,.9),0 0 22px rgba(34,211,238,.35)}
+nav.rail,.rail{perspective:520px}
+nav.rail button,.rail button{position:relative;overflow:visible;color:#eaf6ff!important;font-size:11.5px!important;font-weight:700;text-shadow:0 1px 3px rgba(0,0,10,.9);background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 30%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 62% 78%,#f0abfc 50%,transparent 51%),linear-gradient(145deg,rgba(168,85,247,.42),rgba(34,211,238,.28) 45%,rgba(3,12,24,.96))!important;border:1px solid rgba(103,232,249,.65)!important;border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(2,8,16,.85),0 4px 0 rgba(2,10,18,.95),0 9px 16px rgba(0,0,0,.5);transform-style:preserve-3d;transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) rotateX(-50deg) scale(.8)}60%{opacity:1;transform:translateY(-4px) rotateX(8deg) scale(1.07)}to{opacity:1;transform:none}}
+nav.rail button:hover,.rail button:hover,nav.rail button:focus-visible,.rail button:focus-visible{transform:translateY(-3px) rotateX(7deg) rotateY(-7deg) scale(1.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 0 rgba(2,10,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}
+nav.rail button.on,.rail button.on,nav.rail button.active,.rail button.active{color:#fff!important;border-color:#fbbf24!important;transform:translateY(-2px) scale(1.04);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 5px 0 rgba(2,10,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 18px rgba(251,191,36,.55)}
+.xgo-diagram{background:rgba(3,12,24,.72);border:1px solid rgba(103,232,249,.4);border-radius:16px;padding:14px;margin:14px 0}
+.xgo-diagram svg{width:100%;height:auto;display:block}
+.xgo-diagram figcaption{font-size:13px;opacity:.9;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.xgo-watermark,nav.rail button,.rail button{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <nav class="rail" aria-label="Sections">
+    <div class="logo">XGO<small>API LITE</small></div>
+    <button type="button" data-panel="builder" class="active"><span class="ic">⌁</span>Builder</button>
+    <button type="button" data-panel="headers"><span class="ic">☰</span>Headers</button>
+    <button type="button" data-panel="body"><span class="ic">{ }</span>Body</button>
+    <button type="button" data-panel="auth"><span class="ic">⚿</span>Auth</button>
+    <button type="button" data-panel="code"><span class="ic">&lt;/&gt;</span>Code</button>
+    <button type="button" data-panel="examples"><span class="ic">▦</span>Examples</button>
+    <button type="button" data-panel="guide"><span class="ic">?</span>Guide</button>
+  </nav>
+
+  <main>
+    <header class="top"><img class="xgo-watermark" src="data:image/webp;base64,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" alt="" aria-hidden="true" title="AI-generated illustration">
+      <h1>Xgo API Tester Lite <span class="ver">v1000.0</span></h1>
+      <p class="sub">Build an API request, then copy ready-to-run <strong>curl</strong>, <strong>fetch</strong> or <strong>Python requests</strong> code.</p>
+      <div class="badges">
+        <span class="badge hot">US$19 suggested</span>
+        <span class="badge">Local / offline</span>
+        <span class="badge">Generates code only</span>
+        <span class="badge">No network calls</span>
+      </div>
+    </header>
+
+    <p class="warn"><strong>Honest limit — read first:</strong> this page does <strong>not</strong> call, send or test any API. It only writes code for you to run yourself. <strong>Never paste real secrets, tokens or passwords</strong> into this page — auth fields below are placeholders (like <span style="font-family:var(--mono)">YOUR_TOKEN_HERE</span>) that you replace later, in your own terminal or code.</p>
+
+    <!-- BUILDER -->
+    <section class="panel active" id="panel-builder">
+      <h2>Request builder</h2>
+      <p class="hint">Pick a method and type the URL. Then add headers, a body and auth in their sections, and generate code.</p>
+      <label for="method">Method</label>
+      <div class="row">
+        <select id="method" class="method">
+          <option>GET</option><option>POST</option><option>PUT</option><option>PATCH</option>
+          <option>DELETE</option><option>HEAD</option><option>OPTIONS</option>
+        </select>
+        <input id="url" class="grow" type="text" inputmode="url" autocomplete="off" spellcheck="false"
+               value="https://api.example.com/v1/users" aria-label="Request URL">
+      </div>
+      <div class="chips" id="method-chips" aria-label="Quick methods"></div>
+      <label for="query">Query string (optional, appended to URL)</label>
+      <input id="query" type="text" autocomplete="off" spellcheck="false" placeholder="page=1&amp;limit=20">
+      <div class="stats">
+        <div class="stat"><b id="stat-method">GET</b><span>Method</span></div>
+        <div class="stat"><b id="stat-headers">0</b><span>Headers</span></div>
+        <div class="stat"><b id="stat-body">0</b><span>Body chars</span></div>
+        <div class="stat"><b id="stat-auth">None</b><span>Auth</span></div>
+      </div>
+      <p class="status" id="builder-status" role="status"></p>
+      <div class="btns">
+        <button type="button" class="btn primary" id="go-code">Generate code →</button>
+        <button type="button" class="btn" id="go-headers">Headers</button>
+        <button type="button" class="btn" id="go-body">Body</button>
+        <button type="button" class="btn" id="go-auth">Auth</button>
+        <button type="button" class="btn danger" id="clear-all">Clear all</button>
+      </div>
+    </section>
+
+    <!-- HEADERS -->
+    <section class="panel" id="panel-headers">
+      <h2>Headers</h2>
+      <p class="hint">One header per row. Empty rows are ignored in the generated code. Never put a real token here — use the Auth section's placeholder instead.</p>
+      <div id="header-rows"></div>
+      <div class="chips">
+        <button type="button" class="chip" data-preset="json">+ Content-Type: application/json</button>
+        <button type="button" class="chip" data-preset="accept">+ Accept: application/json</button>
+        <button type="button" class="chip" data-preset="agent">+ User-Agent: Xgo-API-Tester-Lite</button>
+      </div>
+      <p class="status" id="headers-status" role="status"></p>
+      <div class="btns">
+        <button type="button" class="btn primary" id="add-header">+ Add header row</button>
+        <button type="button" class="btn danger" id="clear-headers">Clear headers</button>
+        <button type="button" class="btn" data-goto="code">Generate code →</button>
+      </div>
+    </section>
+
+    <!-- BODY -->
+    <section class="panel" id="panel-body">
+      <h2>Body</h2>
+      <p class="hint">Sent with POST, PUT, PATCH and DELETE. GET and HEAD bodies are left out of generated code, as most servers ignore them.</p>
+      <label for="body-type">Body type</label>
+      <select id="body-type">
+        <option value="none">None</option>
+        <option value="json" selected>JSON</option>
+        <option value="text">Plain text</option>
+        <option value="form">Form (key=value&amp;key2=value2)</option>
+      </select>
+      <label for="body">Body content</label>
+      <textarea id="body" spellcheck="false" placeholder='{"name": "Ada", "role": "admin"}'></textarea>
+      <p class="status" id="body-status" role="status"></p>
+      <div class="btns">
+        <button type="button" class="btn primary" id="format-json">Format JSON</button>
+        <button type="button" class="btn" id="validate-json">Validate</button>
+        <button type="button" class="btn" id="sample-body">Load sample</button>
+        <button type="button" class="btn danger" id="clear-body">Clear body</button>
+        <button type="button" class="btn" data-goto="code">Generate code →</button>
+      </div>
+    </section>
+
+    <!-- AUTH -->
+    <section class="panel" id="panel-auth">
+      <h2>Auth (placeholder only)</h2>
+      <p class="hint">Choose a style and a placeholder name. Generated code contains the placeholder text — you swap in your real credential later, outside this page. Never type a real secret here.</p>
+      <label for="auth-type">Auth type</label>
+      <select id="auth-type">
+        <option value="none">None</option>
+        <option value="bearer">Bearer token</option>
+        <option value="basic">Basic (username : password)</option>
+        <option value="apikey">API key header</option>
+      </select>
+      <div id="auth-fields">
+        <label for="auth-placeholder">Placeholder name (letters, numbers, _)</label>
+        <input id="auth-placeholder" type="text" autocomplete="off" spellcheck="false" value="YOUR_TOKEN_HERE">
+        <label for="auth-header">API key header name (API key style only)</label>
+        <input id="auth-header" type="text" autocomplete="off" spellcheck="false" value="X-API-Key">
+        <label for="auth-user">Username placeholder (Basic style only)</label>
+        <input id="auth-user" type="text" autocomplete="off" spellcheck="false" value="YOUR_USERNAME">
+      </div>
+      <p class="status" id="auth-status" role="status"></p>
+      <div class="btns">
+        <button type="button" class="btn primary" data-goto="code">Generate code →</button>
+        <button type="button" class="btn danger" id="clear-auth">Clear auth</button>
+      </div>
+    </section>
+
+    <!-- CODE -->
+    <section class="panel" id="panel-code">
+      <h2>Generated code</h2>
+      <p class="hint">Copy this and run it yourself. Nothing has been sent anywhere — this page made no network call.</p>
+      <div class="chips" id="code-tabs">
+        <button type="button" class="chip active" data-lang="curl">curl</button>
+        <button type="button" class="chip" data-lang="fetch">fetch (JavaScript)</button>
+        <button type="button" class="chip" data-lang="python">Python requests</button>
+      </div>
+      <pre class="code" id="code-out" tabindex="0"></pre>
+      <p class="status" id="code-status" role="status"></p>
+      <div class="btns">
+        <button type="button" class="btn primary" id="copy-code">Copy code</button>
+        <button type="button" class="btn" id="download-code">Download file</button>
+        <button type="button" class="btn" id="regen">Regenerate</button>
+        <button type="button" class="btn" data-goto="builder">← Back to builder</button>
+      </div>
+    </section>
+
+    <!-- EXAMPLES -->
+    <section class="panel" id="panel-examples">
+      <h2>Examples</h2>
+      <p class="hint">Load a starting point, tweak it, then generate code. Example URLs use api.example.com — swap in your real API address.</p>
+      <div id="example-list"></div>
+    </section>
+
+    <!-- GUIDE -->
+    <section class="panel" id="panel-guide">
+      <h2>Guide &amp; honest limits</h2><figure class="xgo-diagram" aria-label="How API Tester Lite works diagram"><h3>🔌 How it works — picture guide</h3><svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Build request then Add headers then Generate code then Copy and run"><title>API Tester Lite step flow</title><text x="320" y="30" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">API Tester Lite: 4 easy steps</text><g><rect x="10" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#7c3aed"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Build request</text></g><text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="170" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#7c3aed"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Add headers</text></g><text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="330" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#7c3aed"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Generate code</text></g><text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="490" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#7c3aed"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Copy and run</text></g></svg><figcaption>Follow steps 1 to 4 in order. Honest limit: this generates code only and sends nothing — never paste real secrets, tokens or API keys into it.</figcaption></figure>
+      <p class="hint">Xgo API Tester Lite v1000.0 — a small, local, single-file tool by Joel Garland / Xgo.</p>
+      <p class="price">US$19 <span style="font-size:13px;color:var(--muted)">suggested price</span></p>
+      <ul class="tight">
+        <li><strong>What it does:</strong> builds a request (method, URL, query, headers, body, auth placeholder) and generates curl, fetch and Python requests code you can copy or download.</li>
+        <li><strong>What it does not do:</strong> it does not call, send, ping or test any API. There is no network code in this page, no account, no tracking, and nothing leaves your device.</li>
+        <li><strong>Secrets:</strong> never paste real tokens, API keys or passwords here. Auth is a placeholder you replace in your own terminal or code, ideally from an environment variable.</li>
+        <li><strong>Offline:</strong> one HTML file, no external scripts, fonts or links. Open it from disk and it works.</li>
+        <li><strong>Limits:</strong> no response viewer (nothing is sent), no collections/history sync, no OAuth flows, no file uploads or multipart bodies, and generated code is a starting point — check it before running it against a real API.</li>
+        <li><strong>Running the code:</strong> curl needs a terminal; fetch needs a browser console or Node 18+; Python needs the <span style="font-family:var(--mono)">requests</span> package.</li>
+      </ul>
+      <div class="btns">
+        <button type="button" class="btn primary" data-goto="builder">Start building</button>
+        <button type="button" class="btn" data-goto="examples">See examples</button>
+        <button type="button" class="btn" id="copy-price">Copy “US$19”</button>
+      </div>
+    </section>
+
+    <footer>Xgo API Tester Lite v1000.0 · © Joel Garland / Xgo · All Rights Reserved<br>
+    Local preview — generates code only, sends nothing.</footer>
+  </main>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* Xgo API Tester Lite v1000.0 — pure code-generation logic.
+   This script contains NO network calls. The word fetch appears only
+   inside generated code strings for the user to run themselves. */
+var METHODS = ["GET","POST","PUT","PATCH","DELETE","HEAD","OPTIONS"];
+var BODY_METHODS = ["POST","PUT","PATCH","DELETE"];
+var VERSION = "1000.0";
+var PRICE = "US$19";
+
+function normalizeMethod(m){
+  var up = String(m == null ? "" : m).trim().toUpperCase();
+  return METHODS.indexOf(up) >= 0 ? up : "GET";
+}
+function sanitizePlaceholder(s, fallback){
+  var clean = String(s == null ? "" : s).trim().toUpperCase().replace(/[^A-Z0-9_]/g, "_").replace(/^_+|_+$/g, "");
+  return clean || fallback;
+}
+function cleanHeaders(headers){
+  var out = [];
+  (headers || []).forEach(function(h){
+    if(!h) return;
+    var k = String(h.key == null ? "" : h.key).trim();
+    var v = String(h.value == null ? "" : h.value).trim();
+    if(k) out.push({key:k, value:v});
+  });
+  return out;
+}
+function authHeaders(state){
+  var type = state && state.authType;
+  if(type === "bearer"){
+    return [{key:"Authorization", value:"Bearer " + sanitizePlaceholder(state.authPlaceholder, "YOUR_TOKEN_HERE")}];
+  }
+  if(type === "basic"){
+    var user = sanitizePlaceholder(state.authUser, "YOUR_USERNAME");
+    var pass = sanitizePlaceholder(state.authPlaceholder, "YOUR_PASSWORD");
+    return [{key:"Authorization", value:"Basic BASE64_OF_" + user + "_COLON_" + pass}];
+  }
+  if(type === "apikey"){
+    var name = String(state.authHeader == null ? "" : state.authHeader).trim() || "X-API-Key";
+    return [{key:name, value:sanitizePlaceholder(state.authPlaceholder, "YOUR_API_KEY")}];
+  }
+  return [];
+}
+function mergeHeaders(state){
+  var seen = {}, out = [];
+  cleanHeaders(state && state.headers).concat(authHeaders(state || {})).forEach(function(h){
+    var k = h.key.toLowerCase();
+    if(seen[k]) return;
+    seen[k] = true; out.push(h);
+  });
+  return out;
+}
+function fullUrl(state){
+  var url = String((state && state.url) || "").trim();
+  var q = String((state && state.query) || "").trim().replace(/^\?/, "");
+  if(!q) return url;
+  return url + (url.indexOf("?") >= 0 ? "&" : "?") + q;
+}
+function hasBody(state){
+  if(!state) return false;
+  if(BODY_METHODS.indexOf(normalizeMethod(state.method)) < 0) return false;
+  if(!state.bodyType || state.bodyType === "none") return false;
+  return String(state.body || "").trim().length > 0;
+}
+function shellQuote(s){
+  return "'" + String(s).replace(/'/g, "'\\''") + "'";
+}
+function tryParseJson(text){
+  try { return {ok:true, value:JSON.parse(text)}; }
+  catch(e){ return {ok:false, error:String(e && e.message || e)}; }
+}
+function validateUrl(url){
+  var u = String(url == null ? "" : url).trim();
+  if(!u) return {ok:false, message:"URL is empty."};
+  if(/\s/.test(u)) return {ok:false, message:"URL contains spaces — encode them or remove them."};
+  if(!/^https?:\/\//i.test(u)) return {ok:false, message:"URL should start with http:// or https://"};
+  if(!/^https?:\/\/[^\s\/:?#]+/i.test(u)) return {ok:false, message:"URL is missing a host name."};
+  return {ok:true, message:"URL looks OK."};
+}
+function validateBody(state){
+  if(!hasBody(state)) return {ok:true, message:"No body will be included."};
+  if(state.bodyType === "json"){
+    var r = tryParseJson(String(state.body).trim());
+    return r.ok ? {ok:true, message:"Body is valid JSON."}
+                : {ok:false, message:"Body is not valid JSON: " + r.error};
+  }
+  if(state.bodyType === "form" && String(state.body).indexOf("=") < 0){
+    return {ok:false, message:"Form body should look like key=value&key2=value2"};
+  }
+  return {ok:true, message:"Body looks OK."};
+}
+function buildCurl(state){
+  state = state || {};
+  var method = normalizeMethod(state.method);
+  var lines = ["curl -X " + method + " " + shellQuote(fullUrl(state))];
+  mergeHeaders(state).forEach(function(h){
+    lines.push("  -H " + shellQuote(h.key + ": " + h.value));
+  });
+  if(hasBody(state)){
+    lines.push("  --data-raw " + shellQuote(String(state.body).trim()));
+  }
+  return lines.join(" \\\n");
+}
+function jsString(s){ return JSON.stringify(String(s)); }
+function buildFetch(state){
+  state = state || {};
+  var method = normalizeMethod(state.method);
+  var headers = mergeHeaders(state);
+  var out = [];
+  out.push("const response = await fetch(" + jsString(fullUrl(state)) + ", {");
+  out.push("  method: " + jsString(method) + ",");
+  if(headers.length){
+    out.push("  headers: {");
+    headers.forEach(function(h, i){
+      out.push("    " + jsString(h.key) + ": " + jsString(h.value) + (i < headers.length - 1 ? "," : ""));
+    });
+    out.push("  }" + (hasBody(state) ? "," : ""));
+  }
+  if(hasBody(state)){
+    var body = String(state.body).trim();
+    if(state.bodyType === "json" && tryParseJson(body).ok){
+      out.push("  body: JSON.stringify(" + JSON.stringify(JSON.parse(body), null, 2).replace(/\n/g, "\n  ") + ")");
+    } else {
+      out.push("  body: " + jsString(body));
+    }
+  }
+  out.push("});");
+  out.push("console.log(response.status);");
+  out.push("console.log(await response.text());");
+  return out.join("\n");
+}
+function buildPython(state){
+  state = state || {};
+  var method = normalizeMethod(state.method);
+  var headers = mergeHeaders(state);
+  var out = ["import requests", ""];
+  out.push("url = " + jsString(fullUrl(state)));
+  if(headers.length){
+    out.push("headers = {");
+    headers.forEach(function(h, i){
+      out.push("    " + jsString(h.key) + ": " + jsString(h.value) + (i < headers.length - 1 ? "," : ""));
+    });
+    out.push("}");
+  } else {
+    out.push("headers = {}");
+  }
+  var args = ["method=" + jsString(method), "url=url", "headers=headers"];
+  if(hasBody(state)){
+    var body = String(state.body).trim();
+    if(state.bodyType === "json" && tryParseJson(body).ok){
+      out.push("payload = " + JSON.stringify(JSON.parse(body), null, 4)
+        .replace(/: true/g, ": True").replace(/: false/g, ": False").replace(/: null/g, ": None"));
+      args.push("json=payload");
+    } else {
+      out.push("payload = " + jsString(body));
+      args.push("data=payload");
+    }
+  }
+  out.push("");
+  out.push("response = requests.request(" + args.join(", ") + ")");
+  out.push("print(response.status_code)");
+  out.push("print(response.text)");
+  return out.join("\n");
+}
+function generate(state, lang){
+  if(lang === "fetch") return buildFetch(state);
+  if(lang === "python") return buildPython(state);
+  return buildCurl(state);
+}
+function formatJson(text){
+  var r = tryParseJson(String(text || "").trim());
+  return r.ok ? JSON.stringify(r.value, null, 2) : null;
+}
+function stats(state){
+  state = state || {};
+  return {
+    method: normalizeMethod(state.method),
+    headers: mergeHeaders(state).length,
+    bodyChars: hasBody(state) ? String(state.body).trim().length : 0,
+    auth: state.authType && state.authType !== "none" ? state.authType : "None"
+  };
+}
+var EXAMPLES = [
+  {id:"list-users", title:"GET — list users", blurb:"Simple read with an Accept header.",
+   state:{method:"GET", url:"https://api.example.com/v1/users", query:"page=1&limit=20",
+     headers:[{key:"Accept", value:"application/json"}], bodyType:"none", body:"",
+     authType:"none", authPlaceholder:"YOUR_TOKEN_HERE", authHeader:"X-API-Key", authUser:"YOUR_USERNAME"}},
+  {id:"create-user", title:"POST — create a user (JSON)", blurb:"JSON body plus a bearer-token placeholder.",
+   state:{method:"POST", url:"https://api.example.com/v1/users", query:"",
+     headers:[{key:"Content-Type", value:"application/json"}, {key:"Accept", value:"application/json"}],
+     bodyType:"json", body:'{\n  "name": "Ada",\n  "role": "admin"\n}',
+     authType:"bearer", authPlaceholder:"YOUR_TOKEN_HERE", authHeader:"X-API-Key", authUser:"YOUR_USERNAME"}},
+  {id:"update-user", title:"PUT — update a user", blurb:"Replace a record, API-key placeholder header.",
+   state:{method:"PUT", url:"https://api.example.com/v1/users/42", query:"",
+     headers:[{key:"Content-Type", value:"application/json"}],
+     bodyType:"json", body:'{\n  "name": "Ada Lovelace",\n  "role": "editor"\n}',
+     authType:"apikey", authPlaceholder:"YOUR_API_KEY", authHeader:"X-API-Key", authUser:"YOUR_USERNAME"}},
+  {id:"delete-user", title:"DELETE — remove a user", blurb:"No body, bearer-token placeholder.",
+   state:{method:"DELETE", url:"https://api.example.com/v1/users/42", query:"",
+     headers:[{key:"Accept", value:"application/json"}], bodyType:"none", body:"",
+     authType:"bearer", authPlaceholder:"YOUR_TOKEN_HERE", authHeader:"X-API-Key", authUser:"YOUR_USERNAME"}},
+  {id:"search", title:"GET — search with query", blurb:"Query string appended to the URL.",
+   state:{method:"GET", url:"https://api.example.com/v1/search", query:"q=api+tester&sort=newest",
+     headers:[{key:"Accept", value:"application/json"}], bodyType:"none", body:"",
+     authType:"none", authPlaceholder:"YOUR_TOKEN_HERE", authHeader:"X-API-Key", authUser:"YOUR_USERNAME"}}
+];
+function exampleById(id){
+  for(var i = 0; i < EXAMPLES.length; i++) if(EXAMPLES[i].id === id) return EXAMPLES[i];
+  return null;
+}
+var api = {METHODS:METHODS, BODY_METHODS:BODY_METHODS, VERSION:VERSION, PRICE:PRICE,
+  normalizeMethod:normalizeMethod, sanitizePlaceholder:sanitizePlaceholder,
+  cleanHeaders:cleanHeaders, authHeaders:authHeaders, mergeHeaders:mergeHeaders,
+  fullUrl:fullUrl, hasBody:hasBody, shellQuote:shellQuote, tryParseJson:tryParseJson,
+  validateUrl:validateUrl, validateBody:validateBody, buildCurl:buildCurl,
+  buildFetch:buildFetch, buildPython:buildPython, generate:generate,
+  formatJson:formatJson, stats:stats, EXAMPLES:EXAMPLES, exampleById:exampleById};
+if(typeof module !== "undefined" && module.exports) module.exports = api;
+if(typeof window !== "undefined") window.XgoApiTester = api;
+
+/* ---------- UI (browser only) ---------- */
+if(typeof document !== "undefined" && document.getElementById){
+  var $ = function(id){ return document.getElementById(id); };
+  var currentLang = "curl";
+  var toastTimer = null;
+  function toast(msg){
+    var t = $("toast"); t.textContent = msg; t.style.display = "block";
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.style.display = "none"; }, 2200);
+  }
+  function showPanel(name){
+    document.querySelectorAll(".rail button[data-panel]").forEach(function(b){
+      b.classList.toggle("active", b.getAttribute("data-panel") === name);
+    });
+    document.querySelectorAll(".panel").forEach(function(p){
+      p.classList.toggle("active", p.id === "panel-" + name);
+    });
+    if(name === "code") renderCode();
+    refresh();
+  }
+  function addHeaderRow(key, value){
+    var row = document.createElement("div"); row.className = "hrow";
+    var k = document.createElement("input"); k.className = "h-key"; k.placeholder = "Header-Name";
+    k.value = key || ""; k.setAttribute("aria-label", "Header name"); k.autocomplete = "off"; k.spellcheck = false;
+    var v = document.createElement("input"); v.className = "h-val"; v.placeholder = "value";
+    v.value = value || ""; v.setAttribute("aria-label", "Header value"); v.autocomplete = "off"; v.spellcheck = false;
+    var rm = document.createElement("button"); rm.type = "button"; rm.className = "rm";
+    rm.textContent = "×"; rm.title = "Remove this header"; rm.setAttribute("aria-label", "Remove header");
+    rm.addEventListener("click", function(){ row.remove(); refresh(); toast("Header removed"); });
+    k.addEventListener("input", refresh); v.addEventListener("input", refresh);
+    row.appendChild(k); row.appendChild(v); row.appendChild(rm);
+    $("header-rows").appendChild(row);
+    return row;
+  }
+  function collect(){
+    var headers = [];
+    document.querySelectorAll("#header-rows .hrow").forEach(function(row){
+      headers.push({key:row.querySelector(".h-key").value, value:row.querySelector(".h-val").value});
+    });
+    return {method:$("method").value, url:$("url").value, query:$("query").value,
+      headers:headers, bodyType:$("body-type").value, body:$("body").value,
+      authType:$("auth-type").value, authPlaceholder:$("auth-placeholder").value,
+      authHeader:$("auth-header").value, authUser:$("auth-user").value};
+  }
+  function applyState(s){
+    $("method").value = normalizeMethod(s.method);
+    $("url").value = s.url || ""; $("query").value = s.query || "";
+    $("header-rows").innerHTML = "";
+    (s.headers && s.headers.length ? s.headers : [{key:"", value:""}]).forEach(function(h){ addHeaderRow(h.key, h.value); });
+    $("body-type").value = s.bodyType || "none"; $("body").value = s.body || "";
+    $("auth-type").value = s.authType || "none";
+    $("auth-placeholder").value = s.authPlaceholder || "YOUR_TOKEN_HERE";
+    $("auth-header").value = s.authHeader || "X-API-Key";
+    $("auth-user").value = s.authUser || "YOUR_USERNAME";
+    syncMethodChips(); refresh();
+  }
+  function syncMethodChips(){
+    document.querySelectorAll("#method-chips .chip").forEach(function(c){
+      c.classList.toggle("active", c.getAttribute("data-method") === $("method").value);
+    });
+  }
+  function refresh(){
+    var s = collect(), st = stats(s);
+    $("stat-method").textContent = st.method;
+    $("stat-headers").textContent = st.headers;
+    $("stat-body").textContent = st.bodyChars;
+    $("stat-auth").textContent = st.auth === "None" ? "None" : st.auth;
+    var uv = validateUrl(fullUrl(s));
+    $("builder-status").innerHTML = uv.ok
+      ? '<span class="ok">●</span> ' + uv.message + " " + st.method + " " + fullUrl(s)
+      : '<span class="bad">●</span> ' + uv.message;
+    $("headers-status").textContent = cleanHeaders(s.headers).length + " header row(s) will be included" +
+      (authHeaders(s).length ? ", plus 1 auth placeholder header." : ".");
+    var bv = validateBody(s);
+    $("body-status").innerHTML = (bv.ok ? '<span class="ok">●</span> ' : '<span class="bad">●</span> ') + bv.message +
+      (s.bodyType !== "none" && BODY_METHODS.indexOf(normalizeMethod(s.method)) < 0
+        ? " Note: " + normalizeMethod(s.method) + " bodies are left out of generated code." : "");
+    var ah = authHeaders(s);
+    $("auth-status").textContent = ah.length
+      ? "Generated code will include: " + ah[0].key + ": " + ah[0].value
+      : "No auth header will be included.";
+    if($("panel-code").classList.contains("active")) renderCode();
+  }
+  function renderCode(){
+    var s = collect();
+    $("code-out").textContent = generate(s, currentLang);
+    var uv = validateUrl(fullUrl(s)), bv = validateBody(s);
+    $("code-status").innerHTML = (uv.ok && bv.ok)
+      ? '<span class="ok">●</span> Ready to copy. Nothing was sent — run it yourself when you are ready.'
+      : '<span class="bad">●</span> Check: ' + (!uv.ok ? uv.message : bv.message);
+  }
+  function copyText(text, msg){
+    function done(){ toast(msg); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement("textarea"); ta.value = text;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ toast("Copy failed — select the code and copy manually"); }
+      ta.remove();
+    }
+  }
+  /* Rail + goto buttons */
+  document.querySelectorAll(".rail button[data-panel]").forEach(function(b){
+    b.addEventListener("click", function(){ showPanel(b.getAttribute("data-panel")); });
+  });
+  document.querySelectorAll("[data-goto]").forEach(function(b){
+    b.addEventListener("click", function(){ showPanel(b.getAttribute("data-goto")); });
+  });
+  $("go-code").addEventListener("click", function(){ showPanel("code"); });
+  $("go-headers").addEventListener("click", function(){ showPanel("headers"); });
+  $("go-body").addEventListener("click", function(){ showPanel("body"); });
+  $("go-auth").addEventListener("click", function(){ showPanel("auth"); });
+  /* Method chips */
+  METHODS.forEach(function(m){
+    var c = document.createElement("button"); c.type = "button"; c.className = "chip";
+    c.textContent = m; c.setAttribute("data-method", m);
+    c.addEventListener("click", function(){ $("method").value = m; syncMethodChips(); refresh(); });
+    $("method-chips").appendChild(c);
+  });
+  ["method","url","query","body-type","body","auth-type","auth-placeholder","auth-header","auth-user"]
+    .forEach(function(id){
+      $(id).addEventListener("input", function(){ syncMethodChips(); refresh(); });
+      $(id).addEventListener("change", function(){ syncMethodChips(); refresh(); });
+    });
+  /* Headers */
+  $("add-header").addEventListener("click", function(){
+    var row = addHeaderRow("", ""); refresh(); row.querySelector(".h-key").focus();
+  });
+  $("clear-headers").addEventListener("click", function(){
+    $("header-rows").innerHTML = ""; addHeaderRow("", ""); refresh(); toast("Headers cleared");
+  });
+  var PRESETS = {json:["Content-Type","application/json"], accept:["Accept","application/json"],
+                 agent:["User-Agent","Xgo-API-Tester-Lite"]};
+  document.querySelectorAll("[data-preset]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var p = PRESETS[b.getAttribute("data-preset")];
+      var rows = document.querySelectorAll("#header-rows .hrow");
+      var empty = null;
+      rows.forEach(function(r){ if(!empty && !r.querySelector(".h-key").value.trim()) empty = r; });
+      if(empty){ empty.querySelector(".h-key").value = p[0]; empty.querySelector(".h-val").value = p[1]; }
+      else addHeaderRow(p[0], p[1]);
+      refresh(); toast(p[0] + " added");
+    });
+  });
+  /* Body */
+  $("format-json").addEventListener("click", function(){
+    var f = formatJson($("body").value);
+    if(f === null){ toast("Not valid JSON — nothing formatted"); }
+    else { $("body").value = f; $("body-type").value = "json"; toast("JSON formatted"); }
+    refresh();
+  });
+  $("validate-json").addEventListener("click", function(){
+    var s = collect(), bv = validateBody(s);
+    toast(bv.message); refresh();
+  });
+  $("sample-body").addEventListener("click", function(){
+    $("body-type").value = "json";
+    $("body").value = '{\n  "name": "Ada",\n  "role": "admin",\n  "active": true\n}';
+    refresh(); toast("Sample body loaded");
+  });
+  $("clear-body").addEventListener("click", function(){
+    $("body").value = ""; $("body-type").value = "none"; refresh(); toast("Body cleared");
+  });
+  /* Auth */
+  $("clear-auth").addEventListener("click", function(){
+    $("auth-type").value = "none"; $("auth-placeholder").value = "YOUR_TOKEN_HERE";
+    $("auth-header").value = "X-API-Key"; $("auth-user").value = "YOUR_USERNAME";
+    refresh(); toast("Auth cleared");
+  });
+  /* Code */
+  document.querySelectorAll("#code-tabs .chip").forEach(function(c){
+    c.addEventListener("click", function(){
+      currentLang = c.getAttribute("data-lang");
+      document.querySelectorAll("#code-tabs .chip").forEach(function(x){
+        x.classList.toggle("active", x === c);
+      });
+      renderCode();
+    });
+  });
+  $("copy-code").addEventListener("click", function(){
+    copyText($("code-out").textContent, "Code copied — nothing was sent");
+  });
+  $("regen").addEventListener("click", function(){ renderCode(); toast("Code regenerated"); });
+  $("download-code").addEventListener("click", function(){
+    var names = {curl:"xgo-request.sh", fetch:"xgo-request.js", python:"xgo-request.py"};
+    if(!URL.createObjectURL){ toast("Download not supported here — copy the code instead"); return; }
+    var blob = new Blob([$("code-out").textContent + "\n"], {type:"text/plain"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = names[currentLang] || "xgo-request.txt";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 500);
+    toast("Downloaded " + a.download);
+  });
+  /* Examples */
+  EXAMPLES.forEach(function(ex){
+    var card = document.createElement("div"); card.className = "card";
+    var h = document.createElement("h3"); h.textContent = ex.title;
+    var p = document.createElement("p"); p.textContent = ex.blurb;
+    var btns = document.createElement("div"); btns.className = "btns";
+    var load = document.createElement("button"); load.type = "button"; load.className = "btn primary";
+    load.textContent = "Load example";
+    load.addEventListener("click", function(){
+      applyState(JSON.parse(JSON.stringify(ex.state)));
+      showPanel("builder"); toast("Loaded: " + ex.title);
+    });
+    var loadCode = document.createElement("button"); loadCode.type = "button"; loadCode.className = "btn";
+    loadCode.textContent = "Load & view code";
+    loadCode.addEventListener("click", function(){
+      applyState(JSON.parse(JSON.stringify(ex.state)));
+      showPanel("code"); toast("Loaded: " + ex.title);
+    });
+    btns.appendChild(load); btns.appendChild(loadCode);
+    card.appendChild(h); card.appendChild(p); card.appendChild(btns);
+    $("example-list").appendChild(card);
+  });
+  /* Misc */
+  $("clear-all").addEventListener("click", function(){
+    applyState({method:"GET", url:"", query:"", headers:[{key:"", value:""}],
+      bodyType:"none", body:"", authType:"none", authPlaceholder:"YOUR_TOKEN_HERE",
+      authHeader:"X-API-Key", authUser:"YOUR_USERNAME"});
+    toast("Cleared — start fresh");
+  });
+  $("copy-price").addEventListener("click", function(){ copyText(PRICE, PRICE + " copied"); });
+  /* Init */
+  addHeaderRow("Accept", "application/json");
+  syncMethodChips(); refresh();
+}
+</script>
+</body>
+</html>
