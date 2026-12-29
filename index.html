@@ -106,12 +106,19 @@ nav.rail button.on,.rail button.on,nav.rail button.active,.rail button.active{co
       <h1>Xgo API Tester Lite <span class="ver">v1000.0</span></h1>
       <p class="sub">Build an API request, then copy ready-to-run <strong>curl</strong>, <strong>fetch</strong> or <strong>Python requests</strong> code.</p>
       <div class="badges">
-        <span class="badge hot">US$19 suggested</span>
+        <span class="badge hot">A$20/month suggested</span>
         <span class="badge">Local / offline</span>
         <span class="badge">Generates code only</span>
         <span class="badge">No network calls</span>
       </div>
-    </header>
+    <section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
 
     <p class="warn"><strong>Honest limit — read first:</strong> this page does <strong>not</strong> call, send or test any API. It only writes code for you to run yourself. <strong>Never paste real secrets, tokens or passwords</strong> into this page — auth fields below are placeholders (like <span style="font-family:var(--mono)">YOUR_TOKEN_HERE</span>) that you replace later, in your own terminal or code.</p>
 
@@ -244,7 +251,7 @@ nav.rail button.on,.rail button.on,nav.rail button.active,.rail button.active{co
     <section class="panel" id="panel-guide">
       <h2>Guide &amp; honest limits</h2><figure class="xgo-diagram" aria-label="How API Tester Lite works diagram"><h3>🔌 How it works — picture guide</h3><svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Build request then Add headers then Generate code then Copy and run"><title>API Tester Lite step flow</title><text x="320" y="30" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">API Tester Lite: 4 easy steps</text><g><rect x="10" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#7c3aed"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Build request</text></g><text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="170" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#7c3aed"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Add headers</text></g><text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="330" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#7c3aed"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Generate code</text></g><text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text><g><rect x="490" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#7c3aed"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Copy and run</text></g></svg><figcaption>Follow steps 1 to 4 in order. Honest limit: this generates code only and sends nothing — never paste real secrets, tokens or API keys into it.</figcaption></figure>
       <p class="hint">Xgo API Tester Lite v1000.0 — a small, local, single-file tool by Joel Garland / Xgo.</p>
-      <p class="price">US$19 <span style="font-size:13px;color:var(--muted)">suggested price</span></p>
+      <p class="price">A$20/month <span style="font-size:13px;color:var(--muted)">suggested price</span></p>
       <ul class="tight">
         <li><strong>What it does:</strong> builds a request (method, URL, query, headers, body, auth placeholder) and generates curl, fetch and Python requests code you can copy or download.</li>
         <li><strong>What it does not do:</strong> it does not call, send, ping or test any API. There is no network code in this page, no account, no tracking, and nothing leaves your device.</li>
@@ -256,7 +263,7 @@ nav.rail button.on,.rail button.on,nav.rail button.active,.rail button.active{co
       <div class="btns">
         <button type="button" class="btn primary" data-goto="builder">Start building</button>
         <button type="button" class="btn" data-goto="examples">See examples</button>
-        <button type="button" class="btn" id="copy-price">Copy “US$19”</button>
+        <button type="button" class="btn" id="copy-price">Copy “A$20/month”</button>
       </div>
     </section>
 
@@ -274,7 +281,7 @@ nav.rail button.on,.rail button.on,nav.rail button.active,.rail button.active{co
 var METHODS = ["GET","POST","PUT","PATCH","DELETE","HEAD","OPTIONS"];
 var BODY_METHODS = ["POST","PUT","PATCH","DELETE"];
 var VERSION = "1000.0";
-var PRICE = "US$19";
+var PRICE = "A$20/month";
 
 function normalizeMethod(m){
   var up = String(m == null ? "" : m).trim().toUpperCase();
