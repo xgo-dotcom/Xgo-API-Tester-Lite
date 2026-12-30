@@ -35,7 +35,7 @@ includes("LICENSE All Rights Reserved", license, "All Rights Reserved");
 includes("LICENSE Joel Garland", license, "Joel Garland");
 includes("LICENSE Xgo", license, "Xgo");
 includes("README title/version", readme, "Xgo API Tester Lite v1000.0");
-includes("README US$19", readme, "US$19");
+includes("README A$20/month", readme, "A$20/month");
 includes("README honest: does not call", readme, "does not call");
 includes("README never paste secrets", readme.toLowerCase(), "never paste");
 includes("README how to run tests", readme, "node test.js");
@@ -69,7 +69,7 @@ includes("rail scrolls", html, "overflow-y:auto");
   includes("auth option " + a, html, 'value="' + a + '"'));
 ["curl", "fetch", "python"].forEach(l =>
   includes("code tab " + l, html, 'data-lang="' + l + '"'));
-includes("US$19 in page", html, "US$19");
+includes("A$20/month in page", html, "A$20/month");
 includes("honest: does not call/send", html, "does <strong>not</strong> call");
 includes("honest: never paste real secrets", html, "Never paste real secrets");
 includes("placeholder shown", html, "YOUR_TOKEN_HERE");
@@ -80,7 +80,9 @@ includes("phone media query", html, "@media(max-width:430px)");
 /* ---- Offline / no network ---- */
 excludes("no external script src", html, "<script src");
 check("no stylesheet link (favicon data URI only)", !/<link[^>]+stylesheet/i.test(html));
-check("no http href", !/href\s*=\s*"https?:/i.test(html));
+check("no http href except Stripe/PayPal subscription", !/href\s*=\s*"https?:/i.test(html.replace(/https:\/\/(?:buy\.stripe\.com|checkout\.stripe\.com|www\.paypal\.com)\/[^\s\"'<]+/g, "")));
+check("subscription-only Stripe+PayPal buttons present", html.includes('id="xgo-subscribe"') && html.includes('Subscribe with Stripe — A$20/month') && html.includes('Subscribe with PayPal — A$20/month') && !html.includes('Buy Now'));
+check("subscription-only Stripe+PayPal buttons present", html.includes('id="xgo-subscribe"') && html.includes('Subscribe with Stripe — A$20/month') && html.includes('Subscribe with PayPal — A$20/month') && !html.includes('Buy Now'));
 check("no http src", !/src\s*=\s*"https?:/i.test(html));
 excludes("no @import", html, "@import");
 excludes("no XMLHttpRequest", html, "XMLHttpRequest");
@@ -104,7 +106,7 @@ const api = sandbox.module.exports;
  "formatJson", "stats", "exampleById"].forEach(fn =>
   eq("exports " + fn, typeof api[fn], "function"));
 eq("VERSION", api.VERSION, "1000.0");
-eq("PRICE", api.PRICE, "US$19");
+eq("PRICE", api.PRICE, "A$20/month");
 eq("7 methods", api.METHODS.length, 7);
 
 /* normalizeMethod */
